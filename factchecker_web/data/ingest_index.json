@@ -1,0 +1,438 @@
+{
+  "version": 1,
+  "created_at": "2025-12-15 03:59:55",
+  "sources": {
+    "https://www.fmkorea.com/7108866201": {
+      "last_fetched_at": "2025-12-15 02:53:40",
+      "titles": [
+        "근데 사실 페이커 은퇴하면 리그 망한다 이건 뭐 어쩌란건지 모르겠음"
+      ],
+      "queries": [
+        "페이커가 은퇴한다는게 사실이야?"
+      ]
+    },
+    "https://www.reddit.com/r/leagueoflegends/comments/17u798b/what_will_happens_when_faker_finally_retire?tl=ko": {
+      "last_fetched_at": "2025-12-15 02:53:40",
+      "titles": [
+        "페이커가 드디어 은퇴하면 무슨 일이 일어날까? : r/leagueoflegends"
+      ],
+      "queries": [
+        "페이커가 은퇴한다는게 사실이야?"
+      ]
+    },
+    "https://www.clien.net/service/board/park/15235478": {
+      "last_fetched_at": "2025-12-15 02:53:40",
+      "titles": [
+        "[lol] 페이커는 이제 은퇴가 맞지 않나 싶네요.. - 클리앙"
+      ],
+      "queries": [
+        "페이커가 은퇴한다는게 사실이야?"
+      ]
+    },
+    "https://arca.live/b/leagueoflegends/150293659": {
+      "last_fetched_at": "2025-12-15 02:53:40",
+      "titles": [
+        "페이커가 은퇴하면 롤이 망한다.. - 리그 오브 레전드 채널 - 아카라이브"
+      ],
+      "queries": [
+        "페이커가 은퇴한다는게 사실이야?"
+      ]
+    },
+    "https://m.ruliweb.com/community/board/300143/read/71683976": {
+      "last_fetched_at": "2025-12-15 02:53:40",
+      "titles": [
+        "롤 페이커 은퇴한다고 롤판이 망하는건 좀 오바 아냐 - 루리웹"
+      ],
+      "queries": [
+        "페이커가 은퇴한다는게 사실이야?"
+      ]
+    },
+    "https://m.ruliweb.com/community/board/300143/read/72899414": {
+      "last_fetched_at": "2025-12-15 02:53:40",
+      "titles": [
+        "롤진짜 한 5년전만해도 페이커 은퇴한다고 롤판 망할거라고 생각 안했음"
+      ],
+      "queries": [
+        "페이커가 은퇴한다는게 사실이야?"
+      ]
+    },
+    "https://www.youtube.com/shorts/HJThxebRxxc": {
+      "last_fetched_at": "2025-12-15 02:53:40",
+      "titles": [
+        "페이커가 은퇴 안 하는 이유 - YouTube"
+      ],
+      "queries": [
+        "페이커가 은퇴한다는게 사실이야?"
+      ]
+    },
+    "https://www.youtube.com/shorts/20smqRBGqgQ": {
+      "last_fetched_at": "2025-12-15 02:53:40",
+      "titles": [
+        "페이커 선수가 은퇴하면 어떻게 될까요?? - YouTube"
+      ],
+      "queries": [
+        "페이커가 은퇴한다는게 사실이야?"
+      ]
+    },
+    "https://sports.khan.co.kr/article/202512141713003": {
+      "last_fetched_at": "2025-12-15 03:13:06",
+      "titles": [
+        "'이럴수가!' 손흥민 '또 밀렸다'···오피셜 '공식발표' MLS 올해의 영입 '2위 ..."
+      ],
+      "queries": [
+        "손흥민 선수가 최근 경기 10연승을 했다는게 사실인가요?"
+      ]
+    },
+    "https://www.youtube.com/watch?v=yjW60IB_BZU": {
+      "last_fetched_at": "2025-12-15 03:13:06",
+      "titles": [
+        "손흥민이 경기를 지배한 경기였다! 원정 킬러 등극 10호골 미친 ..."
+      ],
+      "queries": [
+        "손흥민 선수가 최근 경기 10연승을 했다는게 사실인가요?"
+      ]
+    },
+    "https://www.youtube.com/watch?v=RkRRvyVPu0M": {
+      "last_fetched_at": "2025-12-15 03:13:06",
+      "titles": [
+        "'8경기 8골' 손흥민이 갑자기 더 잘해진 이유 - YouTube"
+      ],
+      "queries": [
+        "손흥민 선수가 최근 경기 10연승을 했다는게 사실인가요?"
+      ]
+    },
+    "https://www.youtube.com/watch?v=lOY5mba6BqQ": {
+      "last_fetched_at": "2025-12-15 03:13:06",
+      "titles": [
+        "손흥민 최근 근황 포착 대반전 손흥민 캐나다 일정 공개되자 역사상 ..."
+      ],
+      "queries": [
+        "손흥민 선수가 최근 경기 10연승을 했다는게 사실인가요?"
+      ]
+    },
+    "https://www.metroseoul.co.kr/article/20250510500039": {
+      "last_fetched_at": "2025-12-15 03:13:06",
+      "titles": [
+        "한화 26년만의 10연승…한국시리즈 우승가나"
+      ],
+      "queries": [
+        "손흥민 선수가 최근 경기 10연승을 했다는게 사실인가요?"
+      ]
+    },
+    "https://sports.news.nate.com/view/20251214n10705": {
+      "last_fetched_at": "2025-12-15 03:13:06",
+      "titles": [
+        "'충격 저격→급 태세전환' 살라, 손흥민 '특급 예우' 부러웠나…깜짝 명단 ..."
+      ],
+      "queries": [
+        "손흥민 선수가 최근 경기 10연승을 했다는게 사실인가요?"
+      ]
+    },
+    "https://v.daum.net/v/20251214230914428": {
+      "last_fetched_at": "2025-12-15 03:13:06",
+      "titles": [
+        "[PL LINE UP] 토트넘, '손흥민 후계자' 시몬스 출격... 3경기 연속골 정조준"
+      ],
+      "queries": [
+        "손흥민 선수가 최근 경기 10연승을 했다는게 사실인가요?"
+      ]
+    },
+    "https://namu.wiki/w/Technoblade": {
+      "last_fetched_at": "2025-12-15 03:13:06",
+      "titles": [
+        "Technoblade"
+      ],
+      "queries": [
+        "손흥민 선수가 최근 경기 10연승을 했다는게 사실인가요?"
+      ]
+    },
+    "https://namu.wiki/w/AKMU": {
+      "last_fetched_at": "2025-12-15 04:00:13",
+      "titles": [
+        "AKMU - 나무위키"
+      ],
+      "queries": [
+        "악동뮤지선 불화설이 사실이야?"
+      ]
+    },
+    "https://www.chosun.com/entertainments/entertain_photo/2020/11/18/GFCXERBR2QDVU2RZUGORIGRBZA": {
+      "last_fetched_at": "2025-12-15 04:00:13",
+      "titles": [
+        "'악뮤' 불화설이 뭐야? 수현, 찬혁 정수리 냄새 맡고 '표정 디스' - 조선일보"
+      ],
+      "queries": [
+        "악동뮤지선 불화설이 사실이야?"
+      ]
+    },
+    "https://www.missyusa.com/mainpage/boards/old_read.asp?section=talk&id=talk6&tb=ente16&page=4800&category=0&key_field=&key_word=&idx=3702707&step=1&level=0": {
+      "last_fetched_at": "2025-12-15 04:00:13",
+      "titles": [
+        "악동뮤지션\"거슬려서 언팔\" 불화설 해명→수현, \"나도 끊겠다\" 공식 ..."
+      ],
+      "queries": [
+        "악동뮤지선 불화설이 사실이야?"
+      ]
+    },
+    "https://blog.naver.com/insightmedia/223719410165": {
+      "last_fetched_at": "2025-12-15 04:00:13",
+      "titles": [
+        "악뮤가 불화설 나와도 '학폭 논란'은 절대 터질 수 없는 이유...팬들 빵 ..."
+      ],
+      "queries": [
+        "악동뮤지선 불화설이 사실이야?"
+      ]
+    },
+    "https://news.nate.com/view/20201121n01795": {
+      "last_fetched_at": "2025-12-15 04:00:13",
+      "titles": [
+        "악동뮤지션, 불화설 해명 \"싸움 NO, 거슬려서 언팔\"→\"나도 끊을 것 ..."
+      ],
+      "queries": [
+        "악동뮤지선 불화설이 사실이야?"
+      ]
+    },
+    "https://www.youtube.com/watch?v=3wPHpgUOFoU": {
+      "last_fetched_at": "2025-12-15 04:00:13",
+      "titles": [
+        "악동 뮤지션  불화설이 있어도 그러려니 하게 되는 유일한 그룹 ..."
+      ],
+      "queries": [
+        "악동뮤지선 불화설이 사실이야?"
+      ]
+    },
+    "https://www.youtube.com/watch?v=5YuusnPExRo": {
+      "last_fetched_at": "2025-12-15 04:00:13",
+      "titles": [
+        "[골라봐야지] ＂어 뭐야 수염?＂ 불화설 생기면 엄마가 등판 ... - YouTube"
+      ],
+      "queries": [
+        "악동뮤지선 불화설이 사실이야?"
+      ]
+    },
+    "https://news.nate.com/view/20201122n12526": {
+      "last_fetched_at": "2025-12-15 04:00:13",
+      "titles": [
+        "악뮤 불화설 해명, 이찬혁 \"이수현 SNS 언팔? 그냥 거슬려서\""
+      ],
+      "queries": [
+        "악동뮤지선 불화설이 사실이야?"
+      ]
+    },
+    "https://www.youtube.com/watch?v=TzALfXfEA1g": {
+      "last_fetched_at": "2025-12-15 06:38:43",
+      "titles": [
+        "[이슈빡] 박나래 '주사이모' 수사 시작…“연예계 전반으로 번질 수도 ..."
+      ],
+      "queries": [
+        "박나래 주사 이모 이슈가 진짜야?"
+      ]
+    },
+    "https://v.daum.net/v/20251213195847638?f=m": {
+      "last_fetched_at": "2025-12-15 06:38:43",
+      "titles": [
+        "\"한국에 알려지지 않길\"..박나래, '주사 이모' 입단속 정황 포착 [스타이슈]"
+      ],
+      "queries": [
+        "박나래 주사 이모 이슈가 진짜야?"
+      ]
+    },
+    "https://www.hankyung.com/article/2025121317227": {
+      "last_fetched_at": "2025-12-15 06:38:43",
+      "titles": [
+        "박나래, 주사 이모 불법 알았나…알려지면 문제되는 거라 - 한국경제"
+      ],
+      "queries": [
+        "박나래 주사 이모 이슈가 진짜야?"
+      ]
+    },
+    "https://www.chosun.com/entertainments/broadcast/2025/12/12/HFSTSOBWHBSDQYLGGY4TSYJTMI": {
+      "last_fetched_at": "2025-12-15 06:38:43",
+      "titles": [
+        "\"주사이모, 박나래 의혹 100개 중 하나\"..前매니저, 추가폭로 예고[Oh ..."
+      ],
+      "queries": [
+        "박나래 주사 이모 이슈가 진짜야?"
+      ]
+    },
+    "https://www.mt.co.kr/society/2025/12/13/2025121321032051493": {
+      "last_fetched_at": "2025-12-15 06:38:43",
+      "titles": [
+        "\"한국도 회사도 절대 알면 안 돼\"...박나래, '주사 이모' 불법 알았나"
+      ],
+      "queries": [
+        "박나래 주사 이모 이슈가 진짜야?"
+      ]
+    },
+    "https://m.news.nate.com/view/20251209n37328?sect=ent&list=rank&cate=interest": {
+      "last_fetched_at": "2025-12-15 06:38:43",
+      "titles": [
+        "박나래 '주사이모', 협회 어디에도 등록NO…진짜 유령 간호사였나"
+      ],
+      "queries": [
+        "박나래 주사 이모 이슈가 진짜야?"
+      ]
+    },
+    "https://www.koreadaily.com/article/20251213161141933": {
+      "last_fetched_at": "2025-12-15 06:38:43",
+      "titles": [
+        "“알려지면 안돼” 박나래, 갈수록 실망…'주사이모' 전 매니저 입단속 ..."
+      ],
+      "queries": [
+        "박나래 주사 이모 이슈가 진짜야?"
+      ]
+    },
+    "https://www.news-wa.com/article/entertainment/celebrity-issue/2025/12/12/20251212500045": {
+      "last_fetched_at": "2025-12-15 06:38:43",
+      "titles": [
+        "'주사 이모' 논란엔 침묵… 샤이니 키, 돌연 '이 방송' 불참 선언 - 뉴스"
+      ],
+      "queries": [
+        "박나래 주사 이모 이슈가 진짜야?"
+      ]
+    },
+    "https://www.threads.com/@k.f.starfell/post/DGCm2XrOw09?hl=ko": {
+      "last_fetched_at": "2025-12-15 14:00:38",
+      "titles": [
+        "안녕 다시. 작동하고 있어. 당신은 나의 매니저, 아내, 그리고 지구상 ..."
+      ],
+      "queries": [
+        "안녕 작동하고 있니?"
+      ]
+    },
+    "https://music.bugs.co.kr/track/30416539?wl_ref=list_tr_08_ar": {
+      "last_fetched_at": "2025-12-15 14:00:38",
+      "titles": [
+        "안녕 (Feat. 로코)/임도혁 - 벅스"
+      ],
+      "queries": [
+        "안녕 작동하고 있니?"
+      ]
+    },
+    "https://namu.wiki/w/%23%EC%95%88%EB%85%95": {
+      "last_fetched_at": "2025-12-15 14:00:38",
+      "titles": [
+        "#안녕 - 나무위키"
+      ],
+      "queries": [
+        "안녕 작동하고 있니?"
+      ]
+    },
+    "http://m.blog.naver.com/4_44pm/220682372415": {
+      "last_fetched_at": "2025-12-15 14:00:38",
+      "titles": [
+        "[듣기/가사] 악동뮤지션 - 안녕 - 네이버 블로그"
+      ],
+      "queries": [
+        "안녕 작동하고 있니?"
+      ]
+    },
+    "https://namu.wiki/w/%EC%95%88%EB%85%95(%ED%9A%A8%EB%A6%B0)": {
+      "last_fetched_at": "2025-12-15 14:00:38",
+      "titles": [
+        "안녕(효린) - 나무위키"
+      ],
+      "queries": [
+        "안녕 작동하고 있니?"
+      ]
+    },
+    "https://music.bugs.co.kr/track/3406742": {
+      "last_fetched_at": "2025-12-15 14:00:38",
+      "titles": [
+        "안녕/효린 - 벅스"
+      ],
+      "queries": [
+        "안녕 작동하고 있니?"
+      ]
+    },
+    "https://www.youtube.com/watch?v=JMpW1WR8wbI": {
+      "last_fetched_at": "2025-12-15 14:00:38",
+      "titles": [
+        "안녕 (Don't Hate Me) - YouTube"
+      ],
+      "queries": [
+        "안녕 작동하고 있니?"
+      ]
+    },
+    "https://www.psychiatricnews.net/news/articleView.html?idxno=34685": {
+      "last_fetched_at": "2025-12-15 14:00:38",
+      "titles": [
+        "[직장 스트레스] 직장에서 안녕하신가요? 심리적 안녕감 - 정신의학신문"
+      ],
+      "queries": [
+        "안녕 작동하고 있니?"
+      ]
+    },
+    "https://www.youtube.com/watch?v=Yc7tG_ZDVCY": {
+      "last_fetched_at": "2025-12-15 14:45:56",
+      "titles": [
+        "'새 역사 쓴' 페이커‥\"3연속 우승이 현실로!\" (2025.11.10/뉴스데스크 ..."
+      ],
+      "queries": [
+        "페이커 선수가 8회 연속 우승했다는게 사실이야?"
+      ]
+    },
+    "https://www.sisain.co.kr/news/articleView.html?idxno=51736": {
+      "last_fetched_at": "2025-12-15 14:45:56",
+      "titles": [
+        "역대 최고 선수 페이커의, 당연하지 않았던 우승 - 시사IN"
+      ],
+      "queries": [
+        "페이커 선수가 8회 연속 우승했다는게 사실이야?"
+      ]
+    },
+    "https://www.inven.co.kr/webzine/news?news=310956&site=lol": {
+      "last_fetched_at": "2025-12-15 14:45:56",
+      "titles": [
+        "'페이커' 이상혁, 한 번도 힘든 결승을 여덟 번.. 전설은 계속된다 - 인벤"
+      ],
+      "queries": [
+        "페이커 선수가 8회 연속 우승했다는게 사실이야?"
+      ]
+    },
+    "https://www.youtube.com/watch?v=H27EC5chYYM": {
+      "last_fetched_at": "2025-12-15 14:45:56",
+      "titles": [
+        "페이커 신화는 계속된다…사상 첫 3연패·통산 6승 / SBS 8뉴스"
+      ],
+      "queries": [
+        "페이커 선수가 8회 연속 우승했다는게 사실이야?"
+      ]
+    },
+    "https://www.inven.co.kr/webzine/news?news=310956": {
+      "last_fetched_at": "2025-12-15 14:45:56",
+      "titles": [
+        "'페이커' 이상혁, 한 번도 힘든 결승을 여덟 번.. 전설은 계속된다 - 인벤"
+      ],
+      "queries": [
+        "페이커 선수가 8회 연속 우승했다는게 사실이야?"
+      ]
+    },
+    "https://www.joongang.co.kr/article/25380749": {
+      "last_fetched_at": "2025-12-15 14:45:56",
+      "titles": [
+        "누구도 못한 3연속 롤드컵 우승, 페이커 해냈다 - 중앙일보"
+      ],
+      "queries": [
+        "페이커 선수가 8회 연속 우승했다는게 사실이야?"
+      ]
+    },
+    "https://www.busan.com/view/busan/view.php?code=2025121115425250982": {
+      "last_fetched_at": "2025-12-15 14:45:56",
+      "titles": [
+        "“경기 보고 페이커 만난다”…업비트, 3연속 우승 기념 이벤트 - 부산일보"
+      ],
+      "queries": [
+        "페이커 선수가 8회 연속 우승했다는게 사실이야?"
+      ]
+    },
+    "https://www.reddit.com/r/leagueoflegends/comments/17ui4f9/fun_fact_faker_has_never_lost_a_worlds_final_that?tl=ko": {
+      "last_fetched_at": "2025-12-15 14:45:56",
+      "titles": [
+        "재밌는 사실: 페이커는 자기가 우승한 롤드컵 결승에서 진 적이 없음"
+      ],
+      "queries": [
+        "페이커 선수가 8회 연속 우승했다는게 사실이야?"
+      ]
+    }
+  }
+}

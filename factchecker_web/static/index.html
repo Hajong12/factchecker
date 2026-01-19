@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>실시간 이슈 팩트체커</title>
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="header">
+        <div>
+          <div class="title">실시간 이슈 팩트체커</div>
+          <div class="subtitle">Tavily + Chroma RAG + FastAPI</div>
+          <div id="status" class="status"></div>
+        </div>
+        <button id="resetBtn" class="btn secondary">대화 초기화</button>
+      </header>
+
+      <main id="chat" class="chat"></main>
+
+      <footer class="composer">
+        <input id="messageInput" class="input" placeholder="예: 'OOO 밈에서 주장 X는 사실이야?'" />
+        <button id="sendBtn" class="btn primary">전송</button>
+      </footer>
+    </div>
+    <!-- Markdown renderer (client-side) -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <!-- HTML sanitizer to prevent XSS -->
+    <script src="https://cdn.jsdelivr.net/npm/dompurify@3.1.6/dist/purify.min.js"></script>
+    <script src="/static/app.js"></script>
+  </body>
+</html>
+
+
